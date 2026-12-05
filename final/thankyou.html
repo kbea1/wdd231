@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You | Discover Peru Trails</title>
+    <meta name="description" content="Thank you for your trip request. Here is a summary of the information you sent to Discover Peru Trails.">
+    <meta name="author" content="Karla Loyaga">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Thank You | Discover Peru Trails">
+    <meta property="og:description" content="Your trip request was received.">
+    <meta property="og:image" content="https://kbea1.github.io/wdd231/final/images/hero.webp">
+    <meta property="og:url" content="https://kbea1.github.io/wdd231/final/thankyou.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/thankyou.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/favicon.svg" alt="Discover Peru Trails logo" width="40" height="40">
+            <span class="site-name">Discover Peru Trails</span>
+            <button id="menu-button" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+        </div>
+        <nav id="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="./">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Thank You for Your Request!</h1>
+        <section>
+            <h2>Your Information</h2>
+            <dl class="summary">
+                <dt>Name</dt>
+                <dd id="name"></dd>
+                <dt>Email</dt>
+                <dd id="email"></dd>
+                <dt>Region of Interest</dt>
+                <dd id="region"></dd>
+                <dt>Number of Days</dt>
+                <dd id="days"></dd>
+                <dt>Travel Date</dt>
+                <dd id="date"></dd>
+                <dt>Questions or Comments</dt>
+                <dd id="message"></dd>
+            </dl>
+            <a class="cta" href="./">Back to Home</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Discover Peru Trails &bull; Karla Loyaga &bull; WDD 231</p>
+        <p><a href="URL-DEL-VIDEO">Project Video</a> &bull; <a href="attributions.html">Attributions</a></p>
+    </footer>
+</body>
+</html>

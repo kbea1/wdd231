@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Discover Peru Trails</title>
+    <meta name="description" content="Contact Discover Peru Trails to ask questions or request personalized trip suggestions for your visit to Peru.">
+    <meta name="author" content="Karla Loyaga">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact | Discover Peru Trails">
+    <meta property="og:description" content="Request trip suggestions for your visit to Peru.">
+    <meta property="og:image" content="https://kbea1.github.io/wdd231/final/images/hero.webp">
+    <meta property="og:url" content="https://kbea1.github.io/wdd231/final/contact.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/favicon.svg" alt="Discover Peru Trails logo" width="40" height="40">
+            <span class="site-name">Discover Peru Trails</span>
+            <button id="menu-button" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+        </div>
+        <nav id="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="./">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Plan Your Trip</h1>
+
+        <div class="contact-layout">
+            <section>
+                <h2>Request Trip Suggestions</h2>
+                <form class="contact-form" action="thankyou.html" method="get">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="example@email.com" required>
+
+                    <label for="region">Region of Interest</label>
+                    <select id="region" name="region" required>
+                        <option value="">Choose a region</option>
+                        <option value="Coast">Coast</option>
+                        <option value="Andes">Andes</option>
+                        <option value="Amazon">Amazon</option>
+                        <option value="All regions">All regions</option>
+                    </select>
+
+                    <label for="days">Number of Days</label>
+                    <input type="number" id="days" name="days" min="1" max="30" required>
+
+                    <label for="date">Travel Date</label>
+                    <input type="date" id="date" name="date">
+
+                    <label for="message">Questions or Comments</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+
+                    <button type="submit" class="submit-btn">Send Request</button>
+                </form>
+            </section>
+
+            <section>
+                <h2>How It Works</h2>
+                <ol>
+                    <li>Tell us which region you want to visit and how many days you have.</li>
+                    <li>We review your request and prepare a suggested route.</li>
+                    <li>You receive your trip ideas by email within 48 hours.</li>
+                </ol>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Discover Peru Trails &bull; Karla Loyaga &bull; WDD 231</p>
+        <p><a href="URL-DEL-VIDEO">Project Video</a> &bull; <a href="attributions.html">Attributions</a></p>
+    </footer>
+</body>
+</html>
