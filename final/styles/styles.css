@@ -189,6 +189,7 @@ footer {
 
 footer p { margin: 0.25rem 0; }
 footer a { color: var(--white); }
+.footer-logo { margin: 0 auto 0.5rem; }
 
 /* ---------- Larger screens ---------- */
 @media (min-width: 700px) {
