@@ -24,7 +24,7 @@ h1, h2, h3 {
     line-height: 1.2;
 }
 
-/* ---------- Header y menú ---------- */
+/* ---------- Header and navigation ---------- */
 header { background-color: var(--teal); }
 
 .brand {
@@ -70,7 +70,7 @@ nav a[aria-current="page"] {
     font-weight: 600;
 }
 
-/* ---------- Contenido ---------- */
+/* ---------- Main content ---------- */
 main {
     max-width: 1100px;
     margin: 0 auto;
@@ -103,7 +103,7 @@ section h2 { margin-top: 0; }
 
 .cta:hover { background-color: var(--teal); }
 
-/* Regiones */
+/* Regions */
 .region-cards {
     display: grid;
     gap: 1rem;
@@ -118,9 +118,66 @@ section h2 { margin-top: 0; }
 
 .region-card h3 { margin-top: 0; }
 
-/* Consejos */
+/* Travel tips */
 .tips ul { padding-left: 1.25rem; margin: 0; }
 .tips li { margin-bottom: 0.5rem; }
+
+/* ---------- Destinations ---------- */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.filters button,
+.details-btn,
+#close-modal {
+    font: inherit;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border: 2px solid var(--teal);
+    border-radius: 6px;
+    background-color: var(--white);
+    color: var(--teal);
+    cursor: pointer;
+}
+
+.filters button[aria-pressed="true"],
+.filters button:hover,
+.details-btn:hover,
+#close-modal:hover {
+    background-color: var(--teal);
+    color: var(--white);
+}
+
+.destination-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.destination-card {
+    padding: 1.25rem;
+    background-color: var(--white);
+    border-top: 5px solid var(--terracotta);
+    border-radius: 8px;
+}
+
+.destination-card h2 { margin-top: 0; font-size: 1.3rem; }
+.destination-card p { margin: 0.25rem 0; }
+.details-btn { margin-top: 0.75rem; }
+
+/* Modal */
+dialog {
+    width: 90%;
+    max-width: 32rem;
+    padding: 1.5rem;
+    border: none;
+    border-radius: 8px;
+}
+
+dialog::backdrop { background-color: rgb(0 0 0 / 0.6); }
+dialog h2 { margin-top: 0; }
 
 /* ---------- Footer ---------- */
 footer {
@@ -133,7 +190,7 @@ footer {
 footer p { margin: 0.25rem 0; }
 footer a { color: var(--white); }
 
-/* ---------- Pantallas grandes ---------- */
+/* ---------- Larger screens ---------- */
 @media (min-width: 700px) {
     .brand { max-width: 1100px; margin: 0 auto; padding: 0.75rem 2rem; }
 
@@ -161,4 +218,10 @@ footer a { color: var(--white); }
     .hero img { height: 100%; object-fit: cover; }
 
     .region-cards { grid-template-columns: repeat(3, 1fr); }
+
+    .destination-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1000px) {
+    .destination-grid { grid-template-columns: repeat(3, 1fr); }
 }
