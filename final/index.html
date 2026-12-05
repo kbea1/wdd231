@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Discover Peru Trails</title>
+    <meta name="description" content="Plan your trip to Peru with Discover Peru Trails. Explore top destinations on the coast, in the Andes and in the Amazon, plus routes and travel tips.">
+    <meta name="author" content="Karla Loyaga">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Discover Peru Trails">
+    <meta property="og:description" content="Explore Peru from the coast to the Andes and the Amazon.">
+    <meta property="og:image" content="https://kbea1.github.io/wdd231/final/images/hero.webp">
+    <meta property="og:url" content="https://kbea1.github.io/wdd231/final/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/favicon.svg" alt="Discover Peru Trails logo" width="40" height="40">
+            <span class="site-name">Discover Peru Trails</span>
+            <button id="menu-button" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+        </div>
+        <nav id="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="./" aria-current="page">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="home">
+        <h1>Discover the Trails of Peru</h1>
+
+        <section class="hero">
+            <img src="images/hero.webp" alt="Machu Picchu ruins surrounded by green mountains" width="1200" height="795" fetchpriority="high">
+            <div class="hero-text">
+                <h2>Welcome to Peru</h2>
+                <p>From the desert coast to the high Andes and the Amazon rainforest, Peru has a trail for every traveler. Find the best destinations, routes and tips to plan your trip.</p>
+                <a class="cta" href="destinations.html">Explore Destinations</a>
+            </div>
+        </section>
+        
+        <section class="regions">
+            <h2>Three Regions, One Country</h2>
+            <div class="region-cards">
+                <article class="region-card">
+                    <h3>The Coast</h3>
+                    <p>Desert dunes, sandy beaches and ancient adobe cities like Chan Chan, plus some of the best seafood in South America.</p>
+                </article>
+                <article class="region-card">
+                    <h3>The Andes</h3>
+                    <p>Snowy peaks, Inca ruins and colorful markets. Visit Cusco, Machu Picchu and Lake Titicaca.</p>
+                </article>
+                <article class="region-card">
+                    <h3>The Amazon</h3>
+                    <p>A huge rainforest full of rivers, wildlife and lodges in the jungle, from Tambopata to Pacaya Samiria.</p>
+                </article>
+            </div>
+        </section>
+        
+        <section class="tips">
+            <h2>Travel Tips</h2>
+            <ul>
+                <li><strong>Altitude:</strong> Rest on your first day in Cusco or Puno and drink plenty of water.</li>
+                <li><strong>Best season:</strong> The dry season, from May to October, is ideal for the Andes.</li>
+                <li><strong>Tickets:</strong> Buy Machu Picchu tickets weeks before your trip because they sell out.</li>
+                <li><strong>Money:</strong> Carry some Peruvian soles in cash for markets and small towns.</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Discover Peru Trails &bull; Karla Loyaga &bull; WDD 231</p>
+        <p><a href="URL-DEL-VIDEO">Project Video</a> &bull; <a href="attributions.html">Attributions</a></p>
+    </footer>
+</body>
+</html>
